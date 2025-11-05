@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list</title>
+    <script>
+        // Task list with parameter identifiers
+        let taskList = [
+            {"id":"1","label":"Complete project documentation","description":"Write comprehensive documentation for the web application including user guide and API reference","createdDate":"2025-11-05","dueDate":"2025-11-15","status":"pending","idPriority":"2","idComplexity":"4","idCategory":"1","idUrgency":"2"},
+            {"id":"2","label":"Morning workout routine","description":"30 minutes cardio and strength training at the gym","createdDate":"2025-11-05","dueDate":"2025-11-06","status":"pending","idPriority":"3","idComplexity":"2","idCategory":"4","idUrgency":"2"},
+            {"id":"3","label":"Review JavaScript ES6 features","description":"Study arrow functions, promises, async/await, and destructuring for upcoming exam","createdDate":"2025-11-04","dueDate":"2025-11-10","status":"in-progress","idPriority":"1","idComplexity":"3","idCategory":"3","idUrgency":"2"}
+        ];
+
+        // Priority parameter
+        let priorityList = [
+            {"idPriority":"1","priority":"Critical"},
+            {"idPriority":"2","priority":"High"},
+            {"idPriority":"3","priority":"Medium"},
+            {"idPriority":"4","priority":"Low"},
+            {"idPriority":"5","priority":"Very Low"}
+        ];
+
+        // Complexity/Effort parameter
+        let complexityList = [
+            {"idComplexity":"1","complexity":"Very Simple"},
+            {"idComplexity":"2","complexity":"Simple"},
+            {"idComplexity":"3","complexity":"Moderate"},
+            {"idComplexity":"4","complexity":"Complex"},
+            {"idComplexity":"5","complexity":"Very Complex"}
+        ];
+
+        // Category parameter
+        let categoryList = [
+            {"idCategory":"1","category":"Work"},
+            {"idCategory":"2","category":"Personal"},
+            {"idCategory":"3","category":"Study"},
+            {"idCategory":"4","category":"Health"},
+            {"idCategory":"5","category":"Finance"},
+            {"idCategory":"6","category":"Social"}
+        ];
+
+        // Urgency parameter
+        let urgencyList = [
+            {"idUrgency":"1","urgency":"Immediate"},
+            {"idUrgency":"2","urgency":"This Week"},
+            {"idUrgency":"3","urgency":"This Month"},
+            {"idUrgency":"4","urgency":"This Quarter"},
+            {"idUrgency":"5","urgency":"Someday"}
+        ];
+
+        // Display all data in console
+        console.log("=== TASK LIST ===");
+        console.log(taskList);
+        
+        console.log("\n=== PRIORITY LIST ===");
+        console.log(priorityList);
+        
+        console.log("\n=== COMPLEXITY LIST ===");
+        console.log(complexityList);
+        
+        console.log("\n=== CATEGORY LIST ===");
+        console.log(categoryList);
+        
+        console.log("\n=== URGENCY LIST ===");
+        console.log(urgencyList);
+    </script>
+</head>
+<body>
+    <h1>Todo list</h1>
+    <p>F12 to see console</p>
+    
+    <h2>how to check</h2>
+    <ul>
+        <li>Press F12 to open Developer Tools</li>
+        <li>Navigate to the Console tab</li>
+    </ul>
+</body>
+</html>
